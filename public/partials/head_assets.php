@@ -13,7 +13,7 @@
 <link rel="preload" as="image" href="/assets/images/hero-object-640.webp" fetchpriority="high">
 <?php endif; ?>
 <link rel="stylesheet" href="/assets/css/core.css?v=5">
-<link rel="stylesheet" href="/assets/css/parts.css?v=9">
+<link rel="stylesheet" href="/assets/css/parts.css?v=10">
 <?php if (in_array($currentPage, ['index', 'catalog'], true)): ?>
 <script src="/assets/js/reveal.js" defer></script>
 <?php endif; ?>

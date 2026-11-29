@@ -161,7 +161,7 @@ body:has(.hc-burg__in:checked){overflow:visible;overflow-x:clip}
 .hc-nav__l a.is-on{text-shadow:.15em .13em 0 var(--hc-moss-d)}
 .hc-nav__l a.is-on:hover,.hc-nav__l a.is-on:focus-visible{text-shadow:.15em .13em 0 var(--hc-cream)}
 .hc-nav__l a.is-on::before{display:none}
-.hc-nav__cta{display:none}
+.hc-nav__cta{display:flex;opacity:1;transform:none;flex-shrink:0;margin-left:1rem}
 }
 @media (min-width:70rem){
 .hc-nav{padding-left:clamp(4rem,9vw,8rem)}
