@@ -38,7 +38,7 @@ require __DIR__ . '/partials/header.php';
             <p class="hc-cap hc-soft"><?= h($category['name']) ?></p>
             <h2 class="hc-h3"><?= h($product['name']) ?></h2>
           </div>
-          <dl class="product-options">
+          <dl class="product-options" id="arviointi">
             <div><dt><i class="hc-icm" style="--ic:url('/assets/icons/eye.svg')" aria-hidden="true"></i>Finish</dt><dd><?= h($product['color']) ?></dd></div>
             <div><dt><i class="hc-icm" style="--ic:url('/assets/icons/layers.svg')" aria-hidden="true"></i>Features</dt><dd><?= h(implode(' · ', $product['features'] ?? [$product['description']])) ?></dd></div>
           </dl>
